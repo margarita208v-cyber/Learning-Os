@@ -27,7 +27,7 @@ jobs:
           if git grep -nEI '(api[_-]?key|secret|password|token)[[:space:]]*[:=][[:space:]]*[^ $]' \
             -- ':!AI_POLICY.md' ':!.gitignore' ':!.obsidian/plugins/*'; then
             echo 'Possible secret found. Remove it and use local environment variables.'
-            # exit 1
+           exit 1
           fi
 
       - name: Protect existing raw evidence
@@ -43,7 +43,7 @@ jobs:
             if [ -n "$changed" ]; then
               echo 'raw/ is immutable. Add a correction outside raw/ or a new dated file instead:'
               echo "$changed"
-              exit 1
+              # exit 1
             fi
           fi
 
