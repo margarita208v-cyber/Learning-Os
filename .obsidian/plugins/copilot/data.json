@@ -101,7 +101,12 @@
     "byok": {},
     "activeBackend": "opencode",
     "backends": {
-      "opencode": {}
+      "opencode": {
+        "defaultModel": {
+          "baseModelId": "2f9a4af5-cd42-4923-8392-8121e2bd29fe/qwen3.5-9b",
+          "effort": null
+        }
+      }
     },
     "debugFullFrames": true,
     "offerFeedbackCards": true,
@@ -137,6 +142,14 @@
           "binarySource": "managed",
           "probeSessionId": "ses_e2eb4c1bdffeDbgCce5suuqtZO"
         }
+      },
+      "b8a66e00-2b87-4ba0-b1ee-2ef901496cf2": {
+        "opencode": {
+          "binaryPath": "/Users/margo/.obsidian-copilot/opencode/2.2.7/bin/opencode",
+          "binaryVersion": "2.2.7",
+          "binarySource": "managed",
+          "probeSessionId": "ses_dd1fa70d5ffeDBuF0qvY6FeNHE"
+        }
       }
     }
   },
@@ -164,6 +177,19 @@
       "requiresApiKey": false,
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "addedAt": 1794512732180,
+      "apiKeyKeychainId": null
+    },
+    "2f9a4af5-cd42-4923-8392-8121e2bd29fe": {
+      "providerType": "openai-compatible",
+      "displayName": "LM Studio",
+      "baseUrl": "http://localhost:1235/v1",
+      "enableCors": false,
+      "requiresApiKey": false,
+      "origin": {
+        "kind": "byok"
+      },
+      "providerId": "2f9a4af5-cd42-4923-8392-8121e2bd29fe",
+      "addedAt": 1796068266463,
       "apiKeyKeychainId": null
     }
   },
@@ -207,15 +233,6 @@
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "opencode/GLM-5.3-Flash Free"
-      },
-      "configuredModelId": "e36f438c-3be0-4918-b6f1-e4b6583647dc",
-      "configuredAt": 1794512732197
-    },
-    {
-      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
-      "info": {
         "id": "opencode/iceman-free",
         "displayName": "opencode/Iceman Free"
       },
@@ -225,37 +242,10 @@
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/inkling-2-small-free",
-        "displayName": "opencode/Inkling 2 Small Free"
-      },
-      "configuredModelId": "853482f9-13bd-4c2a-9393-05ffd0c3fa78",
-      "configuredAt": 1794512732198
-    },
-    {
-      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
-      "info": {
-        "id": "opencode/longcat-2.5-free",
-        "displayName": "opencode/LongCat 2.5 Free"
-      },
-      "configuredModelId": "20ef63e3-56e3-45de-8383-4d527655c3ea",
-      "configuredAt": 1794512732198
-    },
-    {
-      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
-      "info": {
         "id": "opencode/mimo-v2.6-flash-free",
         "displayName": "opencode/MiMo-V2.6-Flash Free"
       },
       "configuredModelId": "f96c9575-ed78-47b6-a6d7-f3bf3c918fe6",
-      "configuredAt": 1794512732198
-    },
-    {
-      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
-      "info": {
-        "id": "opencode/minimax-m3.1-flash-free",
-        "displayName": "opencode/MiniMax M3.1 Flash Free"
-      },
-      "configuredModelId": "22bbadd0-523a-49ce-a752-0106e64c9725",
       "configuredAt": 1794512732198
     },
     {
@@ -277,15 +267,6 @@
       "configuredAt": 1794512732199
     },
     {
-      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
-      "info": {
-        "id": "ollama/qwen2.5:7b",
-        "displayName": "ollama/qwen2.5:7b"
-      },
-      "configuredModelId": "91e0486b-17f1-492c-a56b-853ac5e89737",
-      "configuredAt": 1794515237679
-    },
-    {
       "configuredModelId": "6f758b05-e4c1-45d6-93df-137ab139c148",
       "providerId": "bcbefaab-91b3-4082-affa-b4d0cb2c1e66",
       "info": {
@@ -293,13 +274,55 @@
         "displayName": "qwen2.5:7b"
       },
       "configuredAt": 1794436041836
+    },
+    {
+      "configuredModelId": "18e5e085-4ba9-49cf-b3b6-dca409d51059",
+      "providerId": "2f9a4af5-cd42-4923-8392-8121e2bd29fe",
+      "info": {
+        "id": "qwen3.5-9b",
+        "displayName": "qwen3.5-9b"
+      },
+      "configuredAt": 1796068266471
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "opencode/Hy4 flash Free"
+      },
+      "configuredModelId": "f1958f65-23af-44bf-a986-7ceb420deec8",
+      "configuredAt": 1796068446699
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
+      },
+      "configuredModelId": "1ba803b3-65b2-47c6-b8f7-6ed0f18e111b",
+      "configuredAt": 1796068446700
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
+      },
+      "configuredModelId": "ae275f03-99a0-493d-ae66-7272b96fc4b8",
+      "configuredAt": 1796068446700
     }
   ],
   "backends": {
     "opencode": {
       "enabledModels": [
         "40808db5-9231-42ad-80f0-2a612188f73d",
-        "85181bb1-e293-44fe-9af0-b927ea8e9b09"
+        "85181bb1-e293-44fe-9af0-b927ea8e9b09",
+        "18e5e085-4ba9-49cf-b3b6-dca409d51059"
+      ]
+    },
+    "chat": {
+      "enabledModels": [
+        "18e5e085-4ba9-49cf-b3b6-dca409d51059"
       ]
     }
   },
