@@ -1,5 +1,6 @@
 [
   "obsidian-git",
   "table-resize",
-  "copilot"
+  "copilot",
+  "obsidian-local-rest-api"
 ]
