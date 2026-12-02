@@ -51,7 +51,7 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": null,
+  "lastDismissedVersion": "4.1.1",
   "lastShownStartupVersion": "4.1.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
