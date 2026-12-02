@@ -1,2 +1,7 @@
-# Preserve raw evidence exactly as added; Git should not rewrite line endings.
-raw/** -text
+# Text files should use LF line endings on all platforms
+*.md text eol=lf
+*.base text eol=lf
+*.canvas text eol=lf
+
+# Binary files should not be converted
+*.{png,jpg,gif,svg,pdf} -text
