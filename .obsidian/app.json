@@ -12,5 +12,5 @@
     "downscalePercent": 100
   },
   "readableLineLength": false,
-  "showLineNumber": true
+  "showLineNumber": false
 }
