@@ -10,8 +10,8 @@ import subprocess
 import json
 import platform
 
-# Путь к папке Obsidian (можно изменить)
-OBSIDIAN_DEDLINES_DIR = Path.home() / "Obsidian" / "Dedlines"
+# Путь к папке с напоминаниями (Learning-Os)
+OBSIDIAN_DEDLINES_DIR = Path.home() / "Learning-Os" / "Dedlines"
 SCRIPTS_DIR = OBSIDIAN_DEDLINES_DIR / "scripts"
 TODOS_FILE = SCRIPTS_DIR / "todos.md"
 TASKS_FILE = SCRIPTS_DIR / "tasks.json"
@@ -238,9 +238,11 @@ def main_menu():
                 for task in content.get("tasks", []):
                     status = "✅" if task.get("completed", False) else "⏳"
                     date_str = task["date"]
-                    print(f"{status} [{date_str}] {task['title']}")
-                    if task.get("description"):
-                        print(f"   {task['description']}")
+                    title = task['title']
+                    desc = task.get('description', '')
+                    print(f"\n{status} [{date_str}] {title}")
+                    if desc:
+                        print(f"   ℹ️  {desc}")
             else:
                 print("Нет сохранённых задач")
                 
