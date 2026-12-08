@@ -301,6 +301,33 @@
       },
       "configuredModelId": "ae275f03-99a0-493d-ae66-7272b96fc4b8",
       "configuredAt": 1796068446700
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/muse-ember-1.1-free",
+        "displayName": "opencode/Muse Ember 1.1 Free"
+      },
+      "configuredModelId": "8e27ae8c-ee0f-4303-934a-07fe7af4a598",
+      "configuredAt": 1796764962229
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "opencode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "a92cd2b0-f364-49bc-8712-006e71f94c23",
+      "configuredAt": 1796764962230
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/tinsel-alpha-free",
+        "displayName": "opencode/Tinsel Alpha Free"
+      },
+      "configuredModelId": "8d5ea9b2-c02c-4bc5-9591-6f09d9d7a0e8",
+      "configuredAt": 1796764962230
     }
   ],
   "backends": {
