@@ -278,15 +278,6 @@
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/seaglass-alpha-free",
-        "displayName": "opencode/Seaglass Alpha Free"
-      },
-      "configuredModelId": "1ba803b3-65b2-47c6-b8f7-6ed0f18e111b",
-      "configuredAt": 1796068446700
-    },
-    {
-      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
-      "info": {
         "id": "opencode/tidepool-alpha-free",
         "displayName": "opencode/Tidepool Alpha Free"
       },
