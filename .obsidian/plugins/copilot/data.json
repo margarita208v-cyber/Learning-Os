@@ -278,15 +278,6 @@
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/tidepool-alpha-free",
-        "displayName": "opencode/Tidepool Alpha Free"
-      },
-      "configuredModelId": "ae275f03-99a0-493d-ae66-7272b96fc4b8",
-      "configuredAt": 1796068446700
-    },
-    {
-      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
-      "info": {
         "id": "opencode/muse-ember-1.1-free",
         "displayName": "opencode/Muse Ember 1.1 Free"
       },
