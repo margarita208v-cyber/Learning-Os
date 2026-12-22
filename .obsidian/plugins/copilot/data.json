@@ -207,7 +207,7 @@
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
-        "displayName": "opencode/DeepSeek V4.1 Flash 1214 Free"
+        "displayName": "opencode/DeepSeek V4.1 Flash Free"
       },
       "configuredModelId": "fadb6e41-1e8c-4a3d-b8e8-35965d40cf7b",
       "configuredAt": 1794512732197
@@ -269,38 +269,56 @@
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/hy4-flash-free",
-        "displayName": "opencode/Hy4 flash Free"
+        "id": "opencode/beam-free",
+        "displayName": "opencode/Beam Free"
       },
-      "configuredModelId": "f1958f65-23af-44bf-a986-7ceb420deec8",
-      "configuredAt": 1796068446699
+      "configuredModelId": "a8fcfac8-639a-4630-a0c7-a0d2d034b6a4",
+      "configuredAt": 1797958175066
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/muse-ember-1.1-free",
-        "displayName": "opencode/Muse Ember 1.1 Free"
+        "id": "opencode/flint-40b-free",
+        "displayName": "opencode/Flint 40B Free"
       },
-      "configuredModelId": "8e27ae8c-ee0f-4303-934a-07fe7af4a598",
-      "configuredAt": 1796764962229
+      "configuredModelId": "3b43bbd8-70e0-4bbd-bb0b-c5c2ffbc75af",
+      "configuredAt": 1797958175067
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/subq-savant-1.4-free",
-        "displayName": "opencode/SubQ Savant 1.4 Free"
+        "id": "opencode/glm-5.3-flash-free",
+        "displayName": "opencode/GLM-5.3-Flash Free"
       },
-      "configuredModelId": "a92cd2b0-f364-49bc-8712-006e71f94c23",
-      "configuredAt": 1796764962230
+      "configuredModelId": "2640cef9-18e5-442a-b8af-412d921bfdc7",
+      "configuredAt": 1797958175067
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/flint-v1.1-free",
-        "displayName": "opencode/Flint 1.1 Free"
+        "id": "opencode/inkling-2-small-free",
+        "displayName": "opencode/Inkling 2 Small Free"
       },
-      "configuredModelId": "73ac77ee-55c0-43c6-a9e9-71ab287a50f0",
-      "configuredAt": 1797020933152
+      "configuredModelId": "25e8418b-4ab6-4914-9af3-fba0ae502308",
+      "configuredAt": 1797958175068
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/longcat-2.5-free",
+        "displayName": "opencode/LongCat 2.5 Free"
+      },
+      "configuredModelId": "73f63880-1d96-492a-b021-91dba30f4856",
+      "configuredAt": 1797958175068
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/minimax-m3.1-flash-free",
+        "displayName": "opencode/MiniMax M3.1 Flash Free"
+      },
+      "configuredModelId": "421e2562-7a36-4134-ae03-1f87eaa69945",
+      "configuredAt": 1797958175068
     }
   ],
   "backends": {
