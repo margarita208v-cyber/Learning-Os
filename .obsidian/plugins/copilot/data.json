@@ -207,7 +207,7 @@
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
-        "displayName": "opencode/DeepSeek V4.1 Flash Free"
+        "displayName": "opencode/DeepSeek V4.1 Flash 1214 Free"
       },
       "configuredModelId": "fadb6e41-1e8c-4a3d-b8e8-35965d40cf7b",
       "configuredAt": 1794512732197
@@ -824,56 +824,462 @@
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/beam-free",
-        "displayName": "opencode/Beam Free"
+        "id": "openai/gpt-5.6-luna-flex",
+        "displayName": "openai/GPT-5.6 Luna Flex"
       },
-      "configuredModelId": "61bd6f67-cf72-4f0a-8925-56d198dfb1f5",
-      "configuredAt": 1798050051725
+      "configuredModelId": "6465cb20-7623-4cc7-877e-e64ad9ceee25",
+      "configuredAt": 1798050056157
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/flint-40b-free",
-        "displayName": "opencode/Flint 40B Free"
+        "id": "openai/gpt-5.6-sol-flex",
+        "displayName": "openai/GPT-5.6 Sol Flex"
       },
-      "configuredModelId": "b2d1b594-2994-4234-a979-91f9176d9f57",
-      "configuredAt": 1798050051725
+      "configuredModelId": "482adeb8-f7fd-4cbc-9a19-80c91960eb14",
+      "configuredAt": 1798050056157
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "opencode/GLM-5.3-Flash Free"
+        "id": "openai/gpt-5.6-terra-flex",
+        "displayName": "openai/GPT-5.6 Terra Flex"
       },
-      "configuredModelId": "940f5de2-e1d1-4b9f-98dd-a538d5cc9f01",
-      "configuredAt": 1798050051725
+      "configuredModelId": "9e797a80-6bae-4b22-84ec-1c59f06e360e",
+      "configuredAt": 1798050056157
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/inkling-2-small-free",
-        "displayName": "opencode/Inkling 2 Small Free"
+        "id": "openai/gpt-6-astra-flex",
+        "displayName": "openai/GPT-6 Astra Flex"
       },
-      "configuredModelId": "697fca20-504d-41c5-bde5-fe526c8c44a9",
-      "configuredAt": 1798050051725
+      "configuredModelId": "018acda1-4569-4411-8907-c3726ed9158d",
+      "configuredAt": 1798050056157
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/longcat-2.5-free",
-        "displayName": "opencode/LongCat 2.5 Free"
+        "id": "openai/gpt-6-astra-healthcare",
+        "displayName": "openai/GPT-6 Astra Healthcare"
       },
-      "configuredModelId": "e054b76d-6dbf-4ec2-a302-0934d09c9b20",
-      "configuredAt": 1798050051725
+      "configuredModelId": "33150d49-fa09-4c89-84a6-8bf31c954dfe",
+      "configuredAt": 1798050056157
     },
     {
       "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
       "info": {
-        "id": "opencode/minimax-m3.1-flash-free",
-        "displayName": "opencode/MiniMax M3.1 Flash Free"
+        "id": "openai/gpt-6-astra-healthcare-fast",
+        "displayName": "openai/GPT-6 Astra Healthcare Fast"
       },
-      "configuredModelId": "f62969c9-84ad-4347-b7fa-456028e8183a",
-      "configuredAt": 1798050051725
+      "configuredModelId": "1dc53327-d66f-4e43-8278-06d45db77bae",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6-cyber",
+        "displayName": "openai/GPT-6 Cyber"
+      },
+      "configuredModelId": "4343e2d9-e681-4b50-ad2b-20dbfb697125",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6-luna-flex",
+        "displayName": "openai/GPT-6 Luna Flex"
+      },
+      "configuredModelId": "759cea6a-3d27-42aa-b1a3-ee152d76fab0",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6-luna-healthcare",
+        "displayName": "openai/GPT-6 Luna Healthcare"
+      },
+      "configuredModelId": "0a4299e0-730d-4864-8d65-7aeb434c8af1",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6-luna-healthcare-fast",
+        "displayName": "openai/GPT-6 Luna Healthcare Fast"
+      },
+      "configuredModelId": "54ee0a48-1860-4330-8297-ef3254f36458",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6-sol-flex",
+        "displayName": "openai/GPT-6 Sol Flex"
+      },
+      "configuredModelId": "f62b5b33-a3bd-47e8-a4d8-9e9a7b177207",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.1-sol-flex",
+        "displayName": "openai/GPT-6.1 Sol Flex"
+      },
+      "configuredModelId": "2c18d228-4445-48ff-86a8-01c8876f749c",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.1-sol-healthcare",
+        "displayName": "openai/GPT-6.1 Sol Healthcare"
+      },
+      "configuredModelId": "acba79ce-ea5f-4392-a733-62ea76afda98",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.1-sol-healthcare-fast",
+        "displayName": "openai/GPT-6.1 Sol Healthcare Fast"
+      },
+      "configuredModelId": "f1c042a1-2cc7-4683-af38-95d21944f15a",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.1-terra-flex",
+        "displayName": "openai/GPT-6.1 Terra Flex"
+      },
+      "configuredModelId": "921521ab-d8ab-4aa0-bb93-1333de3e7f98",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.1-terra-healthcare",
+        "displayName": "openai/GPT-6.1 Terra Healthcare"
+      },
+      "configuredModelId": "c76b844b-39b1-4fd6-9823-16feb8de0e98",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.1-terra-healthcare-fast",
+        "displayName": "openai/GPT-6.1 Terra Healthcare Fast"
+      },
+      "configuredModelId": "6f6a3957-a293-4bf4-a1a7-0e5fe3cf62a5",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-astra",
+        "displayName": "openai/GPT-6.2 Astra",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-17",
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cacheRead": 0.4,
+          "cacheWrite": 10
+        }
+      },
+      "configuredModelId": "e96f5256-49c2-4cf2-9691-68e389c346eb",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-astra-fast",
+        "displayName": "openai/GPT-6.2 Astra Fast",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-17",
+        "cost": {
+          "input": 16,
+          "output": 80,
+          "cacheRead": 0.8,
+          "cacheWrite": 20
+        }
+      },
+      "configuredModelId": "622b4b1a-b0b8-434d-90d5-a2911f871ec8",
+      "configuredAt": 1798050056157
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-astra-healthcare",
+        "displayName": "openai/GPT-6.2 Astra Healthcare"
+      },
+      "configuredModelId": "94a781a0-c4ff-457a-b93e-0cb82488e9ae",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-astra-healthcare-fast",
+        "displayName": "openai/GPT-6.2 Astra Healthcare Fast"
+      },
+      "configuredModelId": "85e8adec-7bd4-46f6-8a5a-8274d6fffb18",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-astra-ultrafast",
+        "displayName": "openai/GPT-6.2 Astra Ultrafast"
+      },
+      "configuredModelId": "081ba0d1-8bd4-46ca-93cb-110253d4e8ef",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-sol",
+        "displayName": "openai/GPT-6.2 Sol",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-17",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1,
+          "cacheWrite": 2.5
+        }
+      },
+      "configuredModelId": "cabcb667-2f58-41cd-adbd-f7c852b687d1",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-sol-fast",
+        "displayName": "openai/GPT-6.2 Sol Fast",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-17",
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
+          "cacheWrite": 5
+        }
+      },
+      "configuredModelId": "df557122-20d8-46de-9424-764677d7cd38",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-sol-healthcare",
+        "displayName": "openai/GPT-6.2 Sol Healthcare"
+      },
+      "configuredModelId": "4a3a0f87-3b19-4997-b251-23cbb539b858",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-sol-healthcare-fast",
+        "displayName": "openai/GPT-6.2 Sol Healthcare Fast"
+      },
+      "configuredModelId": "a1399627-4191-40d8-aa06-bf453eb44b1b",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.2-sol-ultrafast",
+        "displayName": "openai/GPT-6.2 Sol Ultrafast"
+      },
+      "configuredModelId": "f0596c7a-f6d7-4198-9a7f-1e886d3a8697",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.3-astra",
+        "displayName": "openai/GPT-6.3 Astra",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-12-11",
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cacheRead": 0.4,
+          "cacheWrite": 10
+        }
+      },
+      "configuredModelId": "1fa0ba26-7b6d-4200-a36c-278cbd2065c8",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.3-astra-fast",
+        "displayName": "openai/GPT-6.3 Astra Fast",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-12-11",
+        "cost": {
+          "input": 16,
+          "output": 80,
+          "cacheRead": 0.8,
+          "cacheWrite": 20
+        }
+      },
+      "configuredModelId": "24c85575-fa65-4091-b8fa-4c93767649f7",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.3-astra-healthcare",
+        "displayName": "openai/GPT-6.3 Astra Healthcare"
+      },
+      "configuredModelId": "97170c46-c444-4b86-9f79-264bc9b1830f",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "openai/gpt-6.3-astra-healthcare-fast",
+        "displayName": "openai/GPT-6.3 Astra Healthcare Fast"
+      },
+      "configuredModelId": "b5ec930f-0a28-4a9f-8f7c-4f207763fc74",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/flint-v1.1-free",
+        "displayName": "opencode/Flint 1.1 Free"
+      },
+      "configuredModelId": "437d736c-0b00-4136-b83f-6d78bf4721de",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "opencode/Hy4 flash Free"
+      },
+      "configuredModelId": "1c3a934a-9225-452d-9d6b-f29cc71c4aaa",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/muse-ember-1.1-free",
+        "displayName": "opencode/Muse Ember 1.1 Free"
+      },
+      "configuredModelId": "cd270260-a081-42d6-9891-3474245a1cd6",
+      "configuredAt": 1798050056158
+    },
+    {
+      "providerId": "c87870ff-1790-466a-84a9-d8692f7492d9",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "opencode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "861d27a7-383d-474b-aceb-31fca1a7ace2",
+      "configuredAt": 1798050056158
     }
   ],
   "backends": {
